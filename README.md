@@ -12,7 +12,7 @@ public sealed class GitHubProfile
   {
     Me = new Identity(
       Name: "Stevan Freeborn",
-      Role: "Quality Engineer",
+      Role: "Senior Software Engineer",
       Location: "Olathe, Kansas"
     );
 
